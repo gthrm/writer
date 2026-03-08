@@ -1,0 +1,59 @@
+/* Inter — UI font, weights 400 & 500 */
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+
+/* Lora — editor font, regular + italic + medium */
+@import '@fontsource/lora/400.css';
+@import '@fontsource/lora/400-italic.css';
+@import '@fontsource/lora/500.css';
+
+:root {
+  --bg-app: #F9F7F4;
+  --bg-sidebar: #EEEAE4;
+  --bg-sidebar-hover: #E4DFD8;
+  --bg-active: #D8D2C9;
+  --border: #D8D2C9;
+  --text-primary: #1A1A1A;
+  --text-secondary: #6B6560;
+  --text-muted: #9E9891;
+  --accent: #3D3530;
+  --sidebar-width: 220px;
+  --font-ui: 'Inter', system-ui, sans-serif;
+  --font-editor: 'Lora', Georgia, serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-ui);
+  background: var(--bg-app);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  font-family: var(--font-ui);
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+  padding: 0;
+}
+
+input {
+  font-family: var(--font-ui);
+  border: none;
+  outline: none;
+  background: none;
+  color: inherit;
+}
